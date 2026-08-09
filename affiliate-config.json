@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "amazonTag": "powercheck0c-20",
+  "links": {
+    "jackery240":       { "amazonAsin": "", "direct": "" },
+    "jackery500":       { "amazonAsin": "", "direct": "" },
+    "jackery1000":      { "amazonAsin": "", "direct": "" },
+    "jackery1000pro":   { "amazonAsin": "", "direct": "" },
+    "jackery1500pro":   { "amazonAsin": "", "direct": "" },
+    "jackery2000plus":  { "amazonAsin": "", "direct": "" },
+
+    "ecoflowriver2":    { "amazonAsin": "", "direct": "" },
+    "ecoflowriver2max": { "amazonAsin": "", "direct": "" },
+    "ecoflowriver2pro": { "amazonAsin": "", "direct": "" },
+    "ecoflowdelta":     { "amazonAsin": "", "direct": "" },
+    "ecoflowdelta2":    { "amazonAsin": "", "direct": "" },
+    "ecoflowdelta2max": { "amazonAsin": "", "direct": "" },
+    "ecoflowdeltapro":  { "amazonAsin": "", "direct": "" },
+
+    "bluettiac60":      { "amazonAsin": "", "direct": "" },
+    "bluettiac180":     { "amazonAsin": "", "direct": "" },
+    "bluetti200p":      { "amazonAsin": "", "direct": "" },
+    "bluettiac300":     { "amazonAsin": "", "direct": "" },
+
+    "goalzero200x":     { "amazonAsin": "", "direct": "" },
+    "goalzero500x":     { "amazonAsin": "", "direct": "" },
+    "goalzero1000x":    { "amazonAsin": "", "direct": "" },
+    "goalzero1500x":    { "amazonAsin": "", "direct": "" },
+
+    "ankersolixc800":   { "amazonAsin": "", "direct": "" },
+    "ankersolixc1000":  { "amazonAsin": "", "direct": "" },
+    "ankersolixf1200":  { "amazonAsin": "", "direct": "" },
+    "ankersolixf2000":  { "amazonAsin": "", "direct": "" },
+
+    "growattinf1500":   { "amazonAsin": "", "direct": "" },
+    "pecrone1000lfp":   { "amazonAsin": "", "direct": "" }
+  }
+}
