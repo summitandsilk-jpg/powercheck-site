@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Power outage essentials and spare battery calculator | OutageOtter</title>
+<meta name="description" content="Count spare batteries for flashlights and lanterns. Check what you already own, compare lighting options and plan phone and Wi-Fi backup.">
+<link rel="canonical" href="https://summitandsilk-jpg.github.io/powercheck-site/emergency-essentials.html">
+<link rel="icon" href="otter.png"><link rel="stylesheet" href="style.css"><script defer src="essentials.js"></script>
+<style>.hero{gap:24px}.hero>*{min-width:0}.hero output{font-size:18px;line-height:1.5;overflow-wrap:anywhere}.hero form p{font-size:15px}.grid article p:last-child{margin-bottom:0}button{margin-top:15px}h1{overflow-wrap:anywhere}</style></head>
+<body><header><a class="brand" href="index.html"><img src="otter.png" alt="" width="52" height="52">OutageOtter</a><nav><a href="appliances.html">Appliance calculators</a><a href="plan.html">Household plan</a></nav></header>
+<main><section class="hero"><div><p class="eyebrow">Pip’s outage essentials</p><h1>How many spare batteries do you need?</h1>
+<p>Open the battery compartment on one light. Count the cells and read the markings. A full set replaces every cell in that light.</p>
+<p>Group lights that use the same number and type of cells. Run the calculator again for each different group. For sealed rechargeable lights, check the charging cable instead.</p></div>
+<form id="spares"><h2>Count spare sets</h2><p>Start with the example or enter your own numbers. Count only complete, compatible spare sets.</p>
+<div class="inputs">
+<label>Lights (1–100)<input id="lights" type="number" min="1" max="100" value="2" required></label>
+<label>Cells per light (1–24)<input id="cells" type="number" min="1" max="24" value="3" required></label>
+<label>Spare sets per light (1–20)<input id="sets" type="number" min="1" max="20" value="1" required></label>
+<label>Sets on hand, total (0–2,000)<input id="owned" type="number" min="0" max="2000" value="0" required></label></div>
+<output id="answer" aria-live="polite" for="lights cells sets owned"></output>
+<button type="reset">Reset example</button><noscript>Multiply lights by spare sets per light. Subtract the complete spare sets you own, then multiply the shortfall by cells per light.</noscript></form></section>
+<section><h2>Two lights, one spare set each</h2><p>In the example, each light takes three cells. Two complete changes take six spare cells. If you already have one matching set, you only need three more. This counts replacements. Actual hours of light depend on the brightness setting, battery condition and device.</p></section>
+<section><h2>What’s worth buying?</h2><p>Test what you have first. If both lights work and your spare sets cover the target, skip the purchase.</p>
+<p><strong>As an Amazon Associate I earn from qualifying purchases.</strong></p>
+<div class="grid"><article class="card"><p class="eyebrow">For a shared room</p><h3>A lantern for the table</h3><p>A lantern spreads light while you prepare a meal or play cards. A flashlight is easier to aim when looking for a cable. Choose a second lantern only if you need light in two places.</p><p>The Etekcity two-pack lists batteries as included. Check the package contents before ordering extras.</p><p><strong>Paid link</strong> · <a rel="sponsored nofollow noopener" href="https://www.amazon.com/dp/B00XM8HTIS/ref=nosim?tag=outageotterap-20">View the Etekcity lantern pair on Amazon</a></p></article>
+<article class="card"><p class="eyebrow">For lights you already own</p><h3>Matching replacement cells</h3><p>Check the size, voltage and chemistry in the manual. The pack below is for devices that accept 1.5 V AA alkaline cells. If you only need three, a smaller pack may be enough.</p><p>Replace a whole set together. Avoid mixing old and new batteries or different types in one device.</p><p><strong>Paid link</strong> · <a rel="sponsored nofollow noopener" href="https://www.amazon.com/dp/B00NTCH52W/ref=nosim?tag=outageotterap-20">View the Amazon Basics 20-pack of AA batteries on Amazon</a></p></article></div></section>
+<section><h2>What else needs power?</h2><div class="grid"><article class="card"><h3>Phone and charging cable</h3><p>Plug your usual cable into your charged power bank. Check that your phone starts charging. Store the pair together where everyone can find them.</p><a href="plan.html">Add phone charging to your household plan</a></article>
+<article class="card"><h3>Router and modem</h3><p>A 12 W router and an 8 W modem need 80 Wh for four hours before power losses. Internet service also depends on your provider’s equipment.</p><a href="router-runtime.html">Estimate your Wi-Fi backup</a></article></div></section>
+<section><h2>Take the plan offline</h2><p>Save device profiles and compare battery estimates on Android. The spare-set calculator above runs only on this page.</p><a class="cta" referrerpolicy="no-referrer" href="https://play.google.com/store/apps/details?id=com.outageotter.app&amp;utm_source=outageotter_web&amp;utm_medium=referral&amp;utm_campaign=essentials&amp;referrer=utm_source%3Doutageotter_web%26utm_medium%3Dreferral%26utm_campaign%3Dessentials">Get OutageOtter on Google Play</a></section>
+<section><h3>Further reading</h3><p><a href="https://energizer.com/about-batteries/battery-care/">Energizer battery care</a> · <a href="https://www.redcross.org/take-a-class/resources/articles/survival-kit-buying-guide">American Red Cross emergency kit guide</a> · <a href="lighting-runtime.html">Estimate plug-in lighting runtime</a></p></section></main>
+<footer>OutageOtter by Grovesto LLC · <a href="privacy.html">Privacy</a></footer></body></html>
