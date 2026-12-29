@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer">
+<title>Home office battery runtime calculator | OutageOtter</title><meta name="description" content="Add computer, monitor and accessory loads to estimate battery capacity for a home office during an outage.">
+<link rel="canonical" href="https://summitandsilk-jpg.github.io/powercheck-site/home-office-runtime.html"><link rel="icon" href="otter.png"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="appliance.css"><script defer src="math.js"></script><script defer src="appliance.js"></script></head>
+<body class="appliance"><header><a class="brand" href="index.html"><img src="otter.png" alt="" width="52" height="52">OutageOtter</a>
+<nav aria-label="Main"><a href="appliances.html">Appliances</a><a href="index.html#compare">Compare stations</a><a href="plan.html">Household plan</a></nav></header>
+<main>
+<section class="hero"><div><p class="eyebrow">Home office · Battery calculator</p><h1>Can your battery cover a work shift?</h1>
+<p>Use an average computer reading from the work you actually do. Add the screen and peripherals that need to stay on through the shift.</p><small class="muted">These are example loads. If a meter covers the entire power strip, put that total in Computer and set the rest to 0.</small></div>
+<form data-device="home-office" aria-label="Home office energy estimate" autocomplete="off">
+<fieldset><legend>Device use</legend><div class="inputs"><label for="computer">Computer (W)<input type="number" id="computer" min="0.01" max="10000" step="any" value="45" required></label><label for="monitor">External displays (W)<input type="number" id="monitor" min="0" max="10000" step="any" value="25" required></label><label for="other">Other devices (W)<input type="number" id="other" min="0" max="10000" step="any" value="10" required></label><label for="hours">Target hours<input type="number" id="hours" min="0.01" max="8760" step="any" value="4" required></label></div></fieldset>
+<fieldset><legend>Battery</legend><div class="inputs"><label for="wh">Rated capacity (Wh)<input type="number" id="wh" min="0.01" max="10000000" step="any" value="500" required></label><label for="charge">Starting charge (%)<input type="number" id="charge" min="1" max="100" step="any" value="100" required></label><label for="eff">Usable share (%)<input type="number" id="eff" min="1" max="100" step="any" value="85" required></label></div></fieldset>
+<small class="micro">85% is an example allowance for losses. If you enter measured energy available now, set both percentages to 100.</small>
+<noscript>Enable JavaScript for live results or use the formula below.</noscript>
+<output id="result" aria-live="polite" aria-atomic="true"></output>
+<button class="reset" type="reset">Reset example</button>
+</form></section>
+<section class="grid"><article><h2>Count each device once</h2><p>A laptop charging from a monitor through USB-C can already be included in the monitor’s power reading. Measure the entire setup together or keep the individual readings separate. A video call may draw more than writing a document.</p><p class="math">45 W + 25 W + 10 W = 80 W → 320 Wh in 4 h</p></article>
+<article class="card"><h2>Remember your network</h2><p>If the router and modem share this battery, include them under other devices. An extra 20 W for four hours adds another 80 Wh to the energy budget.</p><a href="plan.html">Build a household plan →</a></article></section>
+<section class="grid"><div><h2>How runtime is estimated</h2>
+<p>Multiply rated watt-hours by the starting charge and usable share as fractions. Divide that energy by the average watts to estimate hours. For a target duration, multiply watts by target hours and divide by both fractions to estimate rated capacity.</p>
+<p>These figures assume steady average use and no charging. Idle draw, low-load shutoff, temperature and battery age can shorten runtime. The result includes no extra reserve.</p></div>
+<div class="source"><h2>References</h2><ul><li><a href="https://www.eia.gov/energyexplained/electricity/measuring-electricity.php">U.S. Energy Information Administration · Watts and watt-hours</a></li></ul></div></section>
+<section><h2>Explore other loads</h2><nav class="related" aria-label="Other devices"><a href="refrigerator-runtime.html">Refrigerator</a><a href="router-runtime.html">Wi-Fi router</a><a href="cpap-runtime.html">CPAP</a><a href="lighting-runtime.html">LED lighting</a><a href="fan-runtime.html">Fan</a></nav></section>
+</main>
+<footer><p>OutageOtter by Grovesto LLC · Calculator inputs stay on this page.</p><a referrerpolicy="no-referrer" href="https://play.google.com/store/apps/details?id=com.outageotter.app&amp;utm_source=outageotter_web&amp;utm_medium=referral&amp;utm_campaign=appliances&amp;referrer=utm_source%3Doutageotter_web%26utm_medium%3Dreferral%26utm_campaign%3Dappliances">Get the Android app</a><a href="privacy.html">Privacy</a><a href="https://sites.google.com/view/grovestollc/outageotter-support">App support</a></footer></body></html>
