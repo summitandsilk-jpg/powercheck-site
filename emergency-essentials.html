@@ -3,21 +3,22 @@
 <title>Power outage essentials and spare battery calculator | OutageOtter</title>
 <meta name="description" content="Count spare batteries for flashlights and lanterns. Check what you already own, compare lighting options and plan phone and Wi-Fi backup.">
 <link rel="canonical" href="https://summitandsilk-jpg.github.io/powercheck-site/emergency-essentials.html">
-<link rel="icon" href="otter.png"><link rel="stylesheet" href="style.css"><script defer src="essentials.js"></script>
+<link rel="icon" href="otter.png"><link rel="stylesheet" href="style.css"><script defer src="essentials.js?v=2"></script>
 <style>.hero{gap:24px}.hero>*{min-width:0}.hero output{font-size:18px;line-height:1.5;overflow-wrap:anywhere}.hero form p{font-size:15px}.grid article p:last-child{margin-bottom:0}button{margin-top:15px}h1{overflow-wrap:anywhere}</style></head>
 <body><header><a class="brand" href="index.html"><img src="otter.png" alt="" width="52" height="52">OutageOtter</a><nav><a href="appliances.html">Appliance calculators</a><a href="plan.html">Household plan</a></nav></header>
 <main><section class="hero"><div><p class="eyebrow">Pip’s outage essentials</p><h1>How many spare batteries do you need?</h1>
 <p>Open the battery compartment on one light. Count the cells and read the markings. A full set replaces every cell in that light.</p>
 <p>Group lights that use the same number and type of cells. Run the calculator again for each different group. For sealed rechargeable lights, check the charging cable instead.</p></div>
-<form id="spares"><h2>Count spare sets</h2><p>Start with the example or enter your own numbers. Count only complete, compatible spare sets.</p>
+<form id="spares"><h2>Count spare sets</h2><p>Start with the example or enter your own numbers. Count only matching, unused spares. Exclude batteries already installed.</p>
 <div class="inputs">
 <label>Lights (1–100)<input id="lights" type="number" min="1" max="100" value="2" required></label>
 <label>Cells per light (1–24)<input id="cells" type="number" min="1" max="24" value="3" required></label>
 <label>Spare sets per light (1–20)<input id="sets" type="number" min="1" max="20" value="1" required></label>
-<label>Sets on hand, total (0–2,000)<input id="owned" type="number" min="0" max="2000" value="0" required></label></div>
-<output id="answer" aria-live="polite" for="lights cells sets owned"></output>
+<label>Count my spares in<select id="unit" style="width:100%;min-height:48px;font:inherit"><option value="sets">Complete sets</option><option value="cells">Individual batteries</option></select></label>
+<label><span id="ownedLabel">Sets on hand, total (0–2,000)</span><input id="owned" type="number" min="0" max="2000" value="0" required></label></div>
+<output id="answer" aria-live="polite" for="lights cells sets unit owned"></output>
 <button type="reset">Reset example</button><noscript>Multiply lights by spare sets per light. Subtract the complete spare sets you own, then multiply the shortfall by cells per light.</noscript></form></section>
-<section><h2>Two lights, one spare set each</h2><p>In the example, each light takes three cells. Two complete changes take six spare cells. If you already have one matching set, you only need three more. This counts replacements. Actual hours of light depend on the brightness setting, battery condition and device.</p></section>
+<section><h2>Two lights, one spare set each</h2><p>In the example, each light takes three cells. Two complete changes take six spare cells. Have four matching fresh AAs? Choose “Individual batteries” and enter 4. You need two more to reach six. This counts replacements. Actual hours of light depend on the brightness setting, battery condition and device.</p></section>
 <section><h2>What’s worth buying?</h2><p>Test what you have first. If both lights work and your spare sets cover the target, skip the purchase.</p>
 <p><strong>As an Amazon Associate I earn from qualifying purchases.</strong></p>
 <div class="grid"><article class="card"><p class="eyebrow">For a shared room</p><h3>A lantern for the table</h3><p>A lantern spreads light while you prepare a meal or play cards. A flashlight is easier to aim when looking for a cable. Choose a second lantern only if you need light in two places.</p><p>The Etekcity two-pack lists batteries as included. Check the package contents before ordering extras.</p><p><strong>Paid link</strong> · <a rel="sponsored nofollow noopener" href="https://www.amazon.com/dp/B00XM8HTIS/ref=nosim?tag=outageotterap-20">View the Etekcity lantern pair on Amazon</a></p></article>
