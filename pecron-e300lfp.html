@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PECRON E300LFP runtime calculator | OutageOtter</title><meta name="description" content="Estimate PECRON E300LFP runtime from its 288 Wh capacity. Check the 600 W AC rating and compare three similar models at your load.">
+<link rel="canonical" href="https://summitandsilk-jpg.github.io/powercheck-site/pecron-e300lfp.html">
+<link rel="icon" href="otter.png"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="station-guides.css">
+<script defer src="math.js"></script><script defer src="station-search.js"></script></head>
+<body><header><a class="brand" href="index.html"><img src="otter.png" alt="" width="52" height="52">OutageOtter</a>
+<nav><a href="appliances.html">Appliance calculators</a><a href="power-stations.html">All 50 stations</a><a href="plan.html">Household plan</a><a class="cta" referrerpolicy="no-referrer" href="https://play.google.com/store/apps/details?id=com.outageotter.app&amp;utm_source=outageotter_web&amp;utm_medium=referral&amp;utm_campaign=stations&amp;referrer=utm_source%3Doutageotter_web%26utm_medium%3Dreferral%26utm_campaign%3Dstations">Get the Android app</a></nav></header>
+<main><section class="hero"><div><p class="eyebrow">Power station runtime</p>
+<h1>PECRON E300LFP</h1><p class="specs">288 Wh · 600 W AC</p>
+<p>At full charge and 85% usable energy, this setup has about 244.8 Wh for your devices. Adjust the load to try a different setup.</p>
+<a href="https://www.pecron.com/products/pecron-e300lfp-portable-power-station-600w-288wh" rel="noopener noreferrer">Manufacturer specifications ↗</a></div><form data-main="288" data-cap="600"><div class="inputs">
+<label>Steady load (W)<input type="number" id="watts" required step="any" min="0.01" max="1000000" value="50"></label>
+<label>Usable share (%)<input type="number" id="eff" required step="any" min="1" max="100" value="85"></label>
+<label>Target hours<input type="number" id="hours" required step="any" min="0.01" max="8760" value="8"></label>
+<label>Charge (%)<input type="number" id="charge" required step="any" min="1" max="100" value="100"></label></div>
+<output id="summary" aria-live="polite"></output><button type="reset">Reset</button></form></section>
+<section class="grid"><div><p class="eyebrow">Model notes</p><h2>What to check on the PECRON E300LFP</h2>
+<p>The E300LFP and E500LFP both have a 600 W inverter. This smaller model weighs about 10.6 lb and stores half as much energy as the E500LFP.</p><p>At an assumed 85% usable share, an eight-hour plan has a budget of about 30.6 W on average.</p></div>
+<div class="card"><h2>Three example loads</h2><p>One load at a time, full charge and 85% usable energy. These fixed examples are estimates.</p><ul class="loads"><li><p>Router and modem</p><small>20 W assumed</small><strong>12.2 hours</strong></li><li><p>Desk fan</p><small>50 W assumed</small><strong>4.9 hours</strong></li><li><p>Laptop and monitor</p><small>95 W assumed</small><strong>2.6 hours</strong></li></ul></div></section>
+<section><h2>Compare similar stations</h2><p id="hint" aria-live="polite">The three models below are close in capacity and rated output. Adjust the calculator to compare them with the same settings.</p>
+<div class="models"><article data-name="BLUETTI Elite 30 V2" data-wh="288" data-limit="600" class="card">
+<h3><a href="bluetti-elite-30-v2.html">BLUETTI Elite 30 V2</a></h3><p>288 Wh · 600 W AC</p>
+<p class="metric">4.9 h at 50 W</p><small class="fit"></small></article><article data-name="EcoFlow RIVER 3 Plus" data-wh="286" data-limit="600" class="card">
+<h3><a href="ecoflow-river-3-plus.html">EcoFlow RIVER 3 Plus</a></h3><p>286 Wh · 600 W AC</p>
+<p class="metric">4.9 h at 50 W</p><small class="fit"></small></article><article data-name="Jackery Explorer 300 v2" data-wh="288" data-limit="300" class="card">
+<h3><a href="jackery-explorer-300-v2.html">Jackery Explorer 300 v2</a></h3><p>288 Wh · 300 W AC</p>
+<p class="metric">4.9 h at 50 W</p><small class="fit"></small></article></div><p class="browse"><a href="power-stations.html">Search all 50 power stations →</a></p></section>
+<section class="grid notes"><div><h2>Reading the estimates</h2><p>Multiply stored watt-hours by the usable percentage, then divide by the steady load in watts. The default 85% is an example. A partly charged pack, cold weather or inverter idle draw can shorten runtime.</p><p>Use your measured average watts for runtime. Check running watts, startup surge, voltage and each port’s limit separately. Some units shut down automatically under light loads.</p></div>
+<div class="card"><p class="eyebrow">Different hours for each device?</p><h2>Make a household plan</h2><p>Work out the energy for lighting, internet and other essentials separately. See how much capacity you need before choosing a station.</p><a href="plan.html">Try the household planner →</a></div></section></main>
+<footer><p>OutageOtter by Grovesto LLC · US models · Calculations run in your browser.</p>
+<a href="index.html">Runtime calculator</a><a href="privacy.html">Privacy</a><a href="https://sites.google.com/view/grovestollc/outageotter-support">App support</a></footer></body></html>
