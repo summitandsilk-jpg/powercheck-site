@@ -1,26 +1,5 @@
-<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer">
-<title>Fan battery runtime calculator | OutageOtter</title><meta name="description" content="Estimate power station runtime for one or more fans using measured watts at your preferred speed.">
-<link rel="canonical" href="https://summitandsilk-jpg.github.io/powercheck-site/fan-runtime.html"><link rel="icon" href="otter.png"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="appliance.css"><script defer src="math.js"></script><script defer src="appliance.js"></script></head>
-<body class="appliance"><header><a class="brand" href="index.html"><img src="otter.png" alt="" width="52" height="52">OutageOtter</a>
-<nav aria-label="Main"><a href="appliances.html">Appliances</a><a href="power-stations.html">All 50 stations</a><a href="plan.html">Household plan</a></nav></header>
-<main>
-<section class="hero"><div><p class="eyebrow">Fan · Battery calculator</p><h1>How many hours can a battery run a fan?</h1>
-<p>Measure the fan at the speed you intend to use. Count identical fans running at that speed together.</p><small class="muted">50 W is a sample load. Change the watts to compare readings at different fan speeds.</small></div>
-<form data-device="fan" aria-label="Fan energy estimate" autocomplete="off">
-<fieldset><legend>Device use</legend><div class="inputs"><label for="watts">Watts per fan (W)<input type="number" id="watts" min="0.01" max="10000" step="any" value="50" required></label><label for="fans">Number of fans<input type="number" id="fans" min="1" max="1000" step="1" value="1" required></label><label for="hours">Target hours<input type="number" id="hours" min="0.01" max="8760" step="any" value="8" required></label></div></fieldset>
-<fieldset><legend>Battery</legend><div class="inputs"><label for="wh">Rated capacity (Wh)<input type="number" id="wh" min="0.01" max="10000000" step="any" value="500" required></label><label for="charge">Starting charge (%)<input type="number" id="charge" min="1" max="100" step="any" value="100" required></label><label for="eff">Usable share (%)<input type="number" id="eff" min="1" max="100" step="any" value="85" required></label></div></fieldset>
-<small class="micro">85% is an example allowance for losses. If you enter measured energy available now, set both percentages to 100.</small>
-<noscript>Enable JavaScript for live results or use the formula below.</noscript>
-<output id="result" aria-live="polite" aria-atomic="true"></output>
-<button class="reset" type="reset">Reset example</button>
-</form></section>
-<section class="grid"><article><h2>Compare two speeds</h2><p>If the same fan measures 50 W at one speed and 30 W at another, eight hours requires 400 Wh or 240 Wh respectively. Change the first field to see what that difference means for your battery.</p><p class="math">1 fan × 50 W × 8 h = 400 Wh</p></article>
-<article class="card"><h2>Check motor startup</h2><p>A motor can briefly draw more than its running watts. Check the fan and battery manufacturer limits, especially if several devices start together. Runtime measures power use only and does not predict cooling or heat safety.</p><a href="plan.html">Build a household plan →</a></article></section>
-<section class="grid"><div><h2>How runtime is estimated</h2>
-<p>Multiply rated watt-hours by the starting charge and usable share as fractions. Divide that energy by the average watts to estimate hours. For a target duration, multiply watts by target hours and divide by both fractions to estimate rated capacity.</p>
-<p>These figures assume steady average use and no charging. Idle draw, low-load shutoff, temperature and battery age can shorten runtime. The result includes no extra reserve.</p></div>
-<div class="source"><h2>References</h2><ul><li><a href="https://powerequipment.honda.com/generators/generator-wattage-estimation-guide">Honda · Starting and running wattage</a></li><li><a href="https://www.eia.gov/energyexplained/electricity/measuring-electricity.php">U.S. Energy Information Administration · Watts and watt-hours</a></li></ul></div></section>
-<section><h2>Explore other loads</h2><nav class="related" aria-label="Other devices"><a href="refrigerator-runtime.html">Refrigerator</a><a href="router-runtime.html">Wi-Fi router</a><a href="cpap-runtime.html">CPAP</a><a href="home-office-runtime.html">Home office</a><a href="lighting-runtime.html">LED lighting</a></nav></section>
-</main>
-<footer><p>OutageOtter by Grovesto LLC · Calculator inputs stay on this page.</p><a referrerpolicy="no-referrer" href="https://play.google.com/store/apps/details?id=com.outageotter.app&amp;utm_source=outageotter_web&amp;utm_medium=referral&amp;utm_campaign=appliances&amp;referrer=utm_source%3Doutageotter_web%26utm_medium%3Dreferral%26utm_campaign%3Dappliances">Get the Android app</a><a href="privacy.html">Privacy</a><a href="https://sites.google.com/view/grovestollc/outageotter-support">App support</a></footer></body></html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OutageOtter has moved</title><link rel="canonical" href="https://outageotter-website.pages.dev/fan-runtime">
+<script>const dest=new URL('https://outageotter-website.pages.dev/fan-runtime');const from=new URLSearchParams(location.search).get('utm_source');if(['ig','instagram','youtube','facebook','tiktok'].includes(from))dest.searchParams.set('utm_source',from);location.replace(dest.href)</script>
+<noscript><meta http-equiv="refresh" content="0;url=https://outageotter-website.pages.dev/fan-runtime"></noscript></head>
+<body style="background:#0c202b;color:#fff;font:18px system-ui;padding:10%"><h1>OutageOtter has moved</h1><a style="color:#94ecd1" href="https://outageotter-website.pages.dev/fan-runtime">Continue to OutageOtter</a></body></html>

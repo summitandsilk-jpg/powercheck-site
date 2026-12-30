@@ -1,26 +1,5 @@
-<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer">
-<title>Refrigerator battery runtime calculator | OutageOtter</title><meta name="description" content="Use measured kWh to account for compressor cycles and estimate runtime for a refrigerator or freezer.">
-<link rel="canonical" href="https://summitandsilk-jpg.github.io/powercheck-site/refrigerator-runtime.html"><link rel="icon" href="otter.png"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="appliance.css"><script defer src="math.js"></script><script defer src="appliance.js"></script></head>
-<body class="appliance"><header><a class="brand" href="index.html"><img src="otter.png" alt="" width="52" height="52">OutageOtter</a>
-<nav aria-label="Main"><a href="appliances.html">Appliances</a><a href="power-stations.html">All 50 stations</a><a href="plan.html">Household plan</a></nav></header>
-<main>
-<section class="hero"><div><p class="eyebrow">Refrigerator · Battery calculator</p><h1>How long can a battery run your fridge?</h1>
-<p>A fridge switches on and off. A single watt reading can catch it in the middle of a cycle. Enter the total energy used over a full day or longer.</p><small class="muted">These are sample readings. A 24-hour total includes both cooling and idle periods.</small></div>
-<form data-device="refrigerator" aria-label="Refrigerator energy estimate" autocomplete="off">
-<fieldset><legend>Device use</legend><div class="inputs"><label for="kwh">Energy used (kWh)<input type="number" id="kwh" min="0.001" max="100000" step="any" value="1.2" required></label><label for="period">Measured hours<input type="number" id="period" min="1" max="8760" step="any" value="24" required></label><label for="hours">Target hours<input type="number" id="hours" min="0.01" max="8760" step="any" value="12" required></label></div></fieldset>
-<fieldset><legend>Battery</legend><div class="inputs"><label for="wh">Rated capacity (Wh)<input type="number" id="wh" min="0.01" max="10000000" step="any" value="500" required></label><label for="charge">Starting charge (%)<input type="number" id="charge" min="1" max="100" step="any" value="100" required></label><label for="eff">Usable share (%)<input type="number" id="eff" min="1" max="100" step="any" value="85" required></label></div></fieldset>
-<small class="micro">85% is an example allowance for losses. If you enter measured energy available now, set both percentages to 100.</small>
-<noscript>Enable JavaScript for live results or use the formula below.</noscript>
-<output id="result" aria-live="polite" aria-atomic="true"></output>
-<button class="reset" type="reset">Reset example</button>
-</form></section>
-<section class="grid"><article><h2>Use a complete day</h2><p>If your meter shows 2.4 kWh after 48 hours, enter 2.4 and 48. That gives the same 50 W average as 1.2 kWh over one day. A hotter room or more frequent door openings can change the next day’s result.</p><p class="math">1.2 kWh × 1,000 ÷ 24 h = 50 W average</p></article>
-<article class="card"><h2>Check the compressor surge</h2><p>Compare both continuous and startup power requirements with the output and surge duration your station supports. Average watts alone cannot establish whether the motor will start.</p><a href="plan.html">Build a household plan →</a></article></section>
-<section class="grid"><div><h2>How runtime is estimated</h2>
-<p>Multiply rated watt-hours by the starting charge and usable share as fractions. Divide that energy by the average watts to estimate hours. For a target duration, multiply watts by target hours and divide by both fractions to estimate rated capacity.</p>
-<p>These figures assume steady average use and no charging. Idle draw, low-load shutoff, temperature and battery age can shorten runtime. The result includes no extra reserve.</p></div>
-<div class="source"><h2>References</h2><ul><li><a href="https://powerequipment.honda.com/generators/generator-wattage-estimation-guide">Honda · Starting and running wattage</a></li><li><a href="https://www.eia.gov/energyexplained/electricity/measuring-electricity.php">U.S. Energy Information Administration · Watts and watt-hours</a></li></ul></div></section>
-<section><h2>Explore other loads</h2><nav class="related" aria-label="Other devices"><a href="router-runtime.html">Wi-Fi router</a><a href="cpap-runtime.html">CPAP</a><a href="home-office-runtime.html">Home office</a><a href="lighting-runtime.html">LED lighting</a><a href="fan-runtime.html">Fan</a></nav></section>
-</main>
-<footer><p>OutageOtter by Grovesto LLC · Calculator inputs stay on this page.</p><a referrerpolicy="no-referrer" href="https://play.google.com/store/apps/details?id=com.outageotter.app&amp;utm_source=outageotter_web&amp;utm_medium=referral&amp;utm_campaign=appliances&amp;referrer=utm_source%3Doutageotter_web%26utm_medium%3Dreferral%26utm_campaign%3Dappliances">Get the Android app</a><a href="privacy.html">Privacy</a><a href="https://sites.google.com/view/grovestollc/outageotter-support">App support</a></footer></body></html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OutageOtter has moved</title><link rel="canonical" href="https://outageotter-website.pages.dev/refrigerator-runtime">
+<script>const dest=new URL('https://outageotter-website.pages.dev/refrigerator-runtime');const from=new URLSearchParams(location.search).get('utm_source');if(['ig','instagram','youtube','facebook','tiktok'].includes(from))dest.searchParams.set('utm_source',from);location.replace(dest.href)</script>
+<noscript><meta http-equiv="refresh" content="0;url=https://outageotter-website.pages.dev/refrigerator-runtime"></noscript></head>
+<body style="background:#0c202b;color:#fff;font:18px system-ui;padding:10%"><h1>OutageOtter has moved</h1><a style="color:#94ecd1" href="https://outageotter-website.pages.dev/refrigerator-runtime">Continue to OutageOtter</a></body></html>
